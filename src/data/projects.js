@@ -1,0 +1,67 @@
+export const PROJECTS = [
+  {
+    id: 'cricconnect',
+    title: 'CricConnect',
+    subtitle: 'Real-Time Cricket Tournament & Scoring Platform',
+    badge: 'Google Play Store',
+    category: 'AI-Powered Mobile & Cloud Platform',
+    description:
+      'Architected, built, and published a cross-platform mobile application on the Google Play Store using React Native (Expo SDK 54) and containerized Docker/Node.js microservices hosted on Google Cloud Run.',
+    highlights: [
+      'Deterministic Scoring Engine: Engineered a Finite State Machine (FSM) scoring engine backed by an immutable event-sourcing stack, supporting real-time strike rotation, Super Overs, and lossless O(1) ball-by-ball undo/redo.',
+      'Mathematical & Predictive Modeling: Implemented the Duckworth-Lewis-Stern (DLS) exponential resource decay algorithm for rain-interrupted targets, a Sigmoid Logistic Regression model for live win-probability forecasting, and a 5-axis SVG radar chart for player archetype classification.',
+      'Agentic AI & Resilient NLP: Built an AI assistant using Google Gemini 2.5 with JSON-schema Function Calling for zero-hallucination database queries, paired with a local regex NLP intent fallback ensuring feature availability during API rate limits.',
+      'Real-Time Sync & Secure Payments: Integrated Socket.io room-based pub/sub channels for live score broadcasting, Firebase Cloud Messaging (FCM), and Razorpay checkout secured with constant-time HMAC-SHA256 signature verification.',
+    ],
+    tech: [
+      'React Native',
+      'Expo SDK 54',
+      'Node.js',
+      'MongoDB',
+      'Socket.io',
+      'Google Gemini AI',
+      'Google Cloud Run',
+      'Docker',
+      'Razorpay SDK',
+      'FCM',
+    ],
+    accent: '#7655E8',
+    visualType: 'cricconnect',
+    liveUrl: 'https://play.google.com/store/apps/details?id=com.thillaikannan.cricket',
+    liveLabel: 'View on Google Play',
+  },
+  {
+    id: 'stack-overflow-clone',
+    title: 'Stack Overflow Clone',
+    subtitle: 'Full-Stack Developer Q&A & Community Platform',
+    badge: 'MERN + AWS S3',
+    category: 'Full Stack Web Application',
+    description:
+      'Developed and deployed a full-stack Q&A platform using the MERN stack with JWT authentication, full CRUD operations for questions and answers, and a social Community module.',
+    highlights: [
+      'Implemented secure JWT user authentication alongside complete CRUD workflows for developer questions, answers, and upvote/downvote interactions.',
+      'Built an interactive social Community module supporting photo and video media uploads, likes, and user follower graphs.',
+      'Configured and hosted the static React.js frontend on AWS S3 with public access controls and cloud environment management.',
+    ],
+    tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'AWS S3'],
+    accent: '#4263EB',
+    visualType: 'stackoverflow',
+  },
+  {
+    id: 'matrix-utility-mining',
+    title: 'Matrix-Based Utility Mining System',
+    subtitle: 'High-Utility Itemset Extraction Engine',
+    badge: 'Algorithm & Data Mining',
+    category: 'Data Mining & Algorithm Development',
+    description:
+      'Designed and implemented a matrix-based Apriori data mining solution in Core Java backed by an indexed SQL storage layer to accelerate high-utility itemset extraction across large transactional datasets.',
+    highlights: [
+      'Implemented a Matrix-Based Utility Mining variant of the Apriori Algorithm in Core Java to minimize repeated full-dataset scans.',
+      'Structured an indexed SQL storage and retrieval layer for efficient transactional querying and utility calculation.',
+      'Conducted systematic testing and algorithmic validation across varied transaction volumes.',
+    ],
+    tech: ['Core Java', 'SQL', 'Apriori Algorithm', 'Data Modeling'],
+    accent: '#7655E8',
+    visualType: 'matrixmining',
+  },
+];
